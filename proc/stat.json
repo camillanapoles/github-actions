@@ -1,7 +1,7 @@
 {
   "runtime": {
     "processes": 0,
-    "updatedAt": "2026-12-24T18:50:15.718Z"
+    "updatedAt": "2026-12-24T18:50:16.882Z"
   },
   "executions": {
     "byStatus": {
@@ -34,7 +34,7 @@
   "rules": 6,
   "queue": 0,
   "gitfs": {
-    "head": "c375b84faaa3e6ad8709ebca33e68b9eb21b9dd4",
+    "head": "e4bb9ba0788f87323c1a413681a74cb74e66da2a",
     "files": 89,
     "runtimeRefs": [],
     "workTree": "/home/runner/work/github-actions/github-actions/.actos-fs",
@@ -133,9 +133,7 @@
     "ttlMs": 604800000
   },
   "extra": {
-    "evicted": 0,
-    "promoted": 56,
-    "errors": []
+    "reason": "fs-sync --push"
   },
-  "at": "2026-12-24T18:50:15.923Z"
+  "at": "2026-12-24T18:50:17.089Z"
 }
